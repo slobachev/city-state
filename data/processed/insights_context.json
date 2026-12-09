@@ -1,82 +1,82 @@
 {
   "overview": {
-    "generated_at": "2026-12-08T16:07:44.119344Z",
+    "generated_at": "2026-12-09T18:36:47.395196Z",
     "city": "Kyiv",
     "kpis": {
       "pm25_avg": 8.87,
       "aqi_avg": 34.8,
       "exceedance_rate": 11.1,
-      "period_start": "2026-09-09T17:00:00",
-      "period_end": "2026-12-08T17:00:00"
+      "period_start": "2026-09-10T20:00:00",
+      "period_end": "2026-12-09T20:00:00"
     },
     "worst_districts": [
       {
         "district_slug": "sviatoshynskyi",
         "district_name": "Sviatoshynskyi",
-        "pm25_avg": 11.969335800254168,
+        "pm25_avg": 11.984242916947002,
         "exceedance_rate": 27.289377289377292
       },
       {
         "district_slug": "solomianskyi",
         "district_name": "Solomianskyi",
-        "pm25_avg": 11.757871720116611,
-        "exceedance_rate": 22.756410256410263
+        "pm25_avg": 11.76911826268969,
+        "exceedance_rate": 22.756410256410252
       },
       {
         "district_slug": "podilskyi",
         "district_name": "Podilskyi",
-        "pm25_avg": 11.756613589460969,
-        "exceedance_rate": 24.044703735714975
+        "pm25_avg": 11.765992044963019,
+        "exceedance_rate": 24.06030922884855
       }
     ],
     "best_districts": [
       {
         "district_slug": "pecherskyi",
         "district_name": "Pecherskyi",
-        "pm25_avg": 7.246542946849075,
-        "exceedance_rate": 4.899267399267399
+        "pm25_avg": 7.253199147790989,
+        "exceedance_rate": 4.8992673992674
       },
       {
         "district_slug": "holosiivskyi",
         "district_name": "Holosiivskyi",
-        "pm25_avg": 7.930509082753984,
-        "exceedance_rate": 10.256410256410254
+        "pm25_avg": 7.950870150257905,
+        "exceedance_rate": 10.256410256410257
       },
       {
         "district_slug": "dniprovskyi",
         "district_name": "Dniprovskyi",
-        "pm25_avg": 7.941355498243257,
+        "pm25_avg": 7.962260783434256,
         "exceedance_rate": 9.157509157509159
       }
     ],
     "seasonal": [
       {
         "season": "winter",
-        "pm25_avg": 16.035442743764165
+        "pm25_avg": 14.666462396069537
       },
       {
         "season": "autumn",
-        "pm25_avg": 8.779096026194184
+        "pm25_avg": 8.855248090782657
       }
     ],
     "correlations": {
-      "pm25_wind": -0.166,
-      "pm25_humidity": 0.203,
-      "pm25_temperature": -0.201,
+      "pm25_wind": -0.172,
+      "pm25_humidity": 0.182,
+      "pm25_temperature": -0.17,
       "sample_size": 2161
     },
     "findings": [
       "Sviatoshynskyi has the highest average PM2.5 (12.0 \u00b5g/m\u00b3) across the observation period.",
-      "Seasonal pattern: winter averages 16.0 \u00b5g/m\u00b3 vs autumn at 8.8 \u00b5g/m\u00b3.",
+      "Seasonal pattern: winter averages 14.7 \u00b5g/m\u00b3 vs autumn at 8.9 \u00b5g/m\u00b3.",
       "PM2.5 shows a negative correlation with wind speed (r = -0.17), suggesting dispersion effects.",
-      "Pecherskyi consistently reports the lowest PM2.5 levels (7.2 \u00b5g/m\u00b3 average)."
+      "Pecherskyi consistently reports the lowest PM2.5 levels (7.3 \u00b5g/m\u00b3 average)."
     ]
   },
   "districts": [
     {
       "district_slug": "sviatoshynskyi",
       "district_name": "Sviatoshynskyi",
-      "pm25_avg": 11.97,
+      "pm25_avg": 11.98,
       "exceedance_rate": 27.3,
       "stop_count": 146,
       "mobility_stop_density": 5.84
@@ -84,7 +84,7 @@
     {
       "district_slug": "solomianskyi",
       "district_name": "Solomianskyi",
-      "pm25_avg": 11.76,
+      "pm25_avg": 11.77,
       "exceedance_rate": 22.8,
       "stop_count": 74,
       "mobility_stop_density": 2.96
@@ -92,15 +92,15 @@
     {
       "district_slug": "podilskyi",
       "district_name": "Podilskyi",
-      "pm25_avg": 11.76,
-      "exceedance_rate": 24.0,
+      "pm25_avg": 11.77,
+      "exceedance_rate": 24.1,
       "stop_count": 249,
       "mobility_stop_density": 9.96
     },
     {
       "district_slug": "shevchenkivskyi",
       "district_name": "Shevchenkivskyi",
-      "pm25_avg": 9.52,
+      "pm25_avg": 9.53,
       "exceedance_rate": 15.3,
       "stop_count": null,
       "mobility_stop_density": null
@@ -108,8 +108,8 @@
     {
       "district_slug": "obolonskyi",
       "district_name": "Obolonskyi",
-      "pm25_avg": 9.05,
-      "exceedance_rate": 13.8,
+      "pm25_avg": 9.1,
+      "exceedance_rate": 13.7,
       "stop_count": 297,
       "mobility_stop_density": 11.88
     },
@@ -124,7 +124,7 @@
     {
       "district_slug": "desnianskyi",
       "district_name": "Desnianskyi",
-      "pm25_avg": 8.47,
+      "pm25_avg": 8.46,
       "exceedance_rate": 9.6,
       "stop_count": 207,
       "mobility_stop_density": 8.28
@@ -132,7 +132,7 @@
     {
       "district_slug": "dniprovskyi",
       "district_name": "Dniprovskyi",
-      "pm25_avg": 7.94,
+      "pm25_avg": 7.96,
       "exceedance_rate": 9.2,
       "stop_count": 141,
       "mobility_stop_density": 5.64
@@ -140,7 +140,7 @@
     {
       "district_slug": "holosiivskyi",
       "district_name": "Holosiivskyi",
-      "pm25_avg": 7.93,
+      "pm25_avg": 7.95,
       "exceedance_rate": 10.3,
       "stop_count": 286,
       "mobility_stop_density": 11.44
