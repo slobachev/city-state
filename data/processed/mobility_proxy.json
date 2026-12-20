@@ -35,9 +35,9 @@
     "district_slug": "obolonskyi",
     "stop_count": 297,
     "route_count": 65,
-    "total_trips": 20498.0,
+    "total_trips": 20699.0,
     "mobility_stop_density": 11.88,
-    "trips_per_hour_proxy": 3.12
+    "trips_per_hour_proxy": 3.15
   },
   {
     "district_slug": "pecherskyi",
@@ -51,9 +51,9 @@
     "district_slug": "podilskyi",
     "stop_count": 249,
     "route_count": 75,
-    "total_trips": 18027.0,
+    "total_trips": 18063.0,
     "mobility_stop_density": 9.96,
-    "trips_per_hour_proxy": 2.74
+    "trips_per_hour_proxy": 2.75
   },
   {
     "district_slug": "solomianskyi",
