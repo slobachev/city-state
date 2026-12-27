@@ -1,72 +1,72 @@
 {
-  "generated_at": "2026-12-26T11:23:27.597636Z",
+  "generated_at": "2026-12-27T11:31:39.221790Z",
   "city": "Kyiv",
   "kpis": {
-    "pm25_avg": 10.36,
+    "pm25_avg": 10.35,
     "aqi_avg": 39.9,
     "exceedance_rate": 18.0,
-    "period_start": "2026-09-27T13:00:00",
-    "period_end": "2026-12-26T13:00:00"
+    "period_start": "2026-09-28T13:00:00",
+    "period_end": "2026-12-27T13:00:00"
   },
   "worst_districts": [
     {
       "district_slug": "podilskyi",
       "district_name": "Podilskyi",
-      "pm25_avg": 14.001056563648888,
-      "exceedance_rate": 36.19537331799178
+      "pm25_avg": 13.940290587478767,
+      "exceedance_rate": 35.967978989473856
     },
     {
       "district_slug": "sviatoshynskyi",
       "district_name": "Sviatoshynskyi",
-      "pm25_avg": 12.724691397038336,
-      "exceedance_rate": 31.13553113553113
+      "pm25_avg": 12.688573229491604,
+      "exceedance_rate": 31.135531135531128
     },
     {
       "district_slug": "solomianskyi",
       "district_name": "Solomianskyi",
-      "pm25_avg": 12.60913153901492,
-      "exceedance_rate": 25.516745159602305
+      "pm25_avg": 12.59918793791243,
+      "exceedance_rate": 25.50366300366301
     }
   ],
   "best_districts": [
     {
       "district_slug": "pecherskyi",
       "district_name": "Pecherskyi",
-      "pm25_avg": 7.965233660896926,
+      "pm25_avg": 7.953007315813439,
       "exceedance_rate": 5.7234432234432235
     },
     {
       "district_slug": "holosiivskyi",
       "district_name": "Holosiivskyi",
-      "pm25_avg": 9.463024994927325,
-      "exceedance_rate": 15.064102564102567
+      "pm25_avg": 9.453491950226647,
+      "exceedance_rate": 15.064102564102566
     },
     {
       "district_slug": "dniprovskyi",
       "district_name": "Dniprovskyi",
-      "pm25_avg": 9.750358606408172,
-      "exceedance_rate": 16.535845107273683
+      "pm25_avg": 9.717193928520457,
+      "exceedance_rate": 16.437728937728938
     }
   ],
   "seasonal": [
     {
       "season": "winter",
-      "pm25_avg": 14.716253319994117
+      "pm25_avg": 14.347575147504678
     },
     {
       "season": "autumn",
-      "pm25_avg": 9.414717143722527
+      "pm25_avg": 9.452417962330845
     }
   ],
   "correlations": {
-    "pm25_wind": -0.188,
-    "pm25_humidity": 0.278,
-    "pm25_temperature": -0.165,
+    "pm25_wind": -0.187,
+    "pm25_humidity": 0.268,
+    "pm25_temperature": -0.152,
     "sample_size": 2161
   },
   "findings": [
-    "Podilskyi has the highest average PM2.5 (14.0 \u00b5g/m\u00b3) across the observation period.",
-    "Seasonal pattern: winter averages 14.7 \u00b5g/m\u00b3 vs autumn at 9.4 \u00b5g/m\u00b3.",
+    "Podilskyi has the highest average PM2.5 (13.9 \u00b5g/m\u00b3) across the observation period.",
+    "Seasonal pattern: winter averages 14.3 \u00b5g/m\u00b3 vs autumn at 9.5 \u00b5g/m\u00b3.",
     "PM2.5 shows a negative correlation with wind speed (r = -0.19), suggesting dispersion effects.",
     "Pecherskyi consistently reports the lowest PM2.5 levels (8.0 \u00b5g/m\u00b3 average)."
   ]

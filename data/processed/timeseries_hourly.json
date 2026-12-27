@@ -1,61 +1,5 @@
 [
   {
-    "timestamp": "2026-09-27T13:00:00",
-    "pm25_ug_m3": 6.24,
-    "aqi_pm25": 26.0,
-    "humidity_pct": null,
-    "wind_speed_ms": null
-  },
-  {
-    "timestamp": "2026-09-27T16:00:00",
-    "pm25_ug_m3": 6.48,
-    "aqi_pm25": 27.0,
-    "humidity_pct": null,
-    "wind_speed_ms": null
-  },
-  {
-    "timestamp": "2026-09-27T19:00:00",
-    "pm25_ug_m3": 5.76,
-    "aqi_pm25": 24.0,
-    "humidity_pct": null,
-    "wind_speed_ms": null
-  },
-  {
-    "timestamp": "2026-09-27T22:00:00",
-    "pm25_ug_m3": 8.16,
-    "aqi_pm25": 34.0,
-    "humidity_pct": null,
-    "wind_speed_ms": null
-  },
-  {
-    "timestamp": "2026-09-28T01:00:00",
-    "pm25_ug_m3": 8.64,
-    "aqi_pm25": 36.0,
-    "humidity_pct": null,
-    "wind_speed_ms": null
-  },
-  {
-    "timestamp": "2026-09-28T04:00:00",
-    "pm25_ug_m3": 8.16,
-    "aqi_pm25": 34.0,
-    "humidity_pct": null,
-    "wind_speed_ms": null
-  },
-  {
-    "timestamp": "2026-09-28T07:00:00",
-    "pm25_ug_m3": 7.92,
-    "aqi_pm25": 33.0,
-    "humidity_pct": null,
-    "wind_speed_ms": null
-  },
-  {
-    "timestamp": "2026-09-28T10:00:00",
-    "pm25_ug_m3": 7.92,
-    "aqi_pm25": 33.0,
-    "humidity_pct": null,
-    "wind_speed_ms": null
-  },
-  {
     "timestamp": "2026-09-28T13:00:00",
     "pm25_ug_m3": 9.6,
     "aqi_pm25": 40.0,
@@ -5043,6 +4987,62 @@
     "timestamp": "2026-12-26T13:00:00",
     "pm25_ug_m3": 10.32,
     "aqi_pm25": 43.0,
+    "humidity_pct": null,
+    "wind_speed_ms": null
+  },
+  {
+    "timestamp": "2026-12-26T16:00:00",
+    "pm25_ug_m3": 7.44,
+    "aqi_pm25": 31.0,
+    "humidity_pct": null,
+    "wind_speed_ms": null
+  },
+  {
+    "timestamp": "2026-12-26T19:00:00",
+    "pm25_ug_m3": 5.04,
+    "aqi_pm25": 21.0,
+    "humidity_pct": null,
+    "wind_speed_ms": null
+  },
+  {
+    "timestamp": "2026-12-26T22:00:00",
+    "pm25_ug_m3": 4.56,
+    "aqi_pm25": 19.0,
+    "humidity_pct": null,
+    "wind_speed_ms": null
+  },
+  {
+    "timestamp": "2026-12-27T01:00:00",
+    "pm25_ug_m3": 4.08,
+    "aqi_pm25": 17.0,
+    "humidity_pct": null,
+    "wind_speed_ms": null
+  },
+  {
+    "timestamp": "2026-12-27T04:00:00",
+    "pm25_ug_m3": 5.52,
+    "aqi_pm25": 23.0,
+    "humidity_pct": null,
+    "wind_speed_ms": null
+  },
+  {
+    "timestamp": "2026-12-27T07:00:00",
+    "pm25_ug_m3": 8.88,
+    "aqi_pm25": 37.0,
+    "humidity_pct": null,
+    "wind_speed_ms": null
+  },
+  {
+    "timestamp": "2026-12-27T10:00:00",
+    "pm25_ug_m3": 9.12,
+    "aqi_pm25": 38.0,
+    "humidity_pct": null,
+    "wind_speed_ms": null
+  },
+  {
+    "timestamp": "2026-12-27T13:00:00",
+    "pm25_ug_m3": 8.64,
+    "aqi_pm25": 36.0,
     "humidity_pct": null,
     "wind_speed_ms": null
   }
