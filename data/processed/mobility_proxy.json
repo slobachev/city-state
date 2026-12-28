@@ -3,7 +3,7 @@
     "district_slug": "darnytskyi",
     "stop_count": 198,
     "route_count": 42,
-    "total_trips": 11391.0,
+    "total_trips": 11390.0,
     "mobility_stop_density": 7.92,
     "trips_per_hour_proxy": 1.73
   },
@@ -19,7 +19,7 @@
     "district_slug": "dniprovskyi",
     "stop_count": 134,
     "route_count": 49,
-    "total_trips": 7691.0,
+    "total_trips": 7693.0,
     "mobility_stop_density": 5.36,
     "trips_per_hour_proxy": 1.17
   },
@@ -51,7 +51,7 @@
     "district_slug": "podilskyi",
     "stop_count": 247,
     "route_count": 74,
-    "total_trips": 17304.0,
+    "total_trips": 17306.0,
     "mobility_stop_density": 9.88,
     "trips_per_hour_proxy": 2.63
   },
