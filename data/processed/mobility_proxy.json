@@ -33,11 +33,11 @@
   },
   {
     "district_slug": "obolonskyi",
-    "stop_count": 299,
+    "stop_count": 297,
     "route_count": 66,
-    "total_trips": 19760.0,
-    "mobility_stop_density": 11.96,
-    "trips_per_hour_proxy": 3.01
+    "total_trips": 19428.0,
+    "mobility_stop_density": 11.88,
+    "trips_per_hour_proxy": 2.96
   },
   {
     "district_slug": "pecherskyi",
@@ -67,7 +67,7 @@
     "district_slug": "sviatoshynskyi",
     "stop_count": 146,
     "route_count": 40,
-    "total_trips": 10260.0,
+    "total_trips": 10280.0,
     "mobility_stop_density": 5.84,
     "trips_per_hour_proxy": 1.56
   }
