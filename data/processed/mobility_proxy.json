@@ -11,39 +11,39 @@
     "district_slug": "desnianskyi",
     "stop_count": 197,
     "route_count": 39,
-    "total_trips": 11879.0,
+    "total_trips": 12052.0,
     "mobility_stop_density": 7.88,
-    "trips_per_hour_proxy": 1.81
+    "trips_per_hour_proxy": 1.83
   },
   {
     "district_slug": "dniprovskyi",
     "stop_count": 136,
     "route_count": 50,
-    "total_trips": 7916.0,
+    "total_trips": 7938.0,
     "mobility_stop_density": 5.44,
-    "trips_per_hour_proxy": 1.2
+    "trips_per_hour_proxy": 1.21
   },
   {
     "district_slug": "holosiivskyi",
     "stop_count": 287,
     "route_count": 61,
-    "total_trips": 16965.0,
+    "total_trips": 17026.0,
     "mobility_stop_density": 11.48,
-    "trips_per_hour_proxy": 2.58
+    "trips_per_hour_proxy": 2.59
   },
   {
     "district_slug": "obolonskyi",
     "stop_count": 297,
     "route_count": 66,
-    "total_trips": 19698.0,
+    "total_trips": 19884.0,
     "mobility_stop_density": 11.88,
-    "trips_per_hour_proxy": 3.0
+    "trips_per_hour_proxy": 3.03
   },
   {
     "district_slug": "pecherskyi",
     "stop_count": 95,
     "route_count": 35,
-    "total_trips": 6394.0,
+    "total_trips": 6396.0,
     "mobility_stop_density": 3.8,
     "trips_per_hour_proxy": 0.97
   },
@@ -51,9 +51,9 @@
     "district_slug": "podilskyi",
     "stop_count": 249,
     "route_count": 75,
-    "total_trips": 17717.0,
+    "total_trips": 17822.0,
     "mobility_stop_density": 9.96,
-    "trips_per_hour_proxy": 2.7
+    "trips_per_hour_proxy": 2.71
   },
   {
     "district_slug": "solomianskyi",
@@ -67,8 +67,8 @@
     "district_slug": "sviatoshynskyi",
     "stop_count": 146,
     "route_count": 40,
-    "total_trips": 10362.0,
+    "total_trips": 10420.0,
     "mobility_stop_density": 5.84,
-    "trips_per_hour_proxy": 1.58
+    "trips_per_hour_proxy": 1.59
   }
 ]
